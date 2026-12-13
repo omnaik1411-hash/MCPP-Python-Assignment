@@ -24,15 +24,15 @@ def main():
             print("invaild choice.please select 1-5.")
             continue
         
-        num1=float(input("enter first number:"))
-        num2=float(input("enter second number:"))
+        number1=float(input("enter first number:"))
+        number2=float(input("enter second number:"))
         if choice=="1":
-            print("result :",add(num1,num2))
+            print("result :",add(number1,number2))
         elif choice=="2":
-            print("result :",subtract(num1,num2))
+            print("result :",subtract(number1,number2))
         elif choice=="3":
-            print("result :",multily(num1,num2))
+            print("result :",multily(number1,number2))
         elif choice=="4":
-            print("result :",divide(num1,num2))
+            print("result :",divide(number1,number2))
 
 main()
