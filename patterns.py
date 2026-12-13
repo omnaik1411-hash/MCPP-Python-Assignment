@@ -1,9 +1,9 @@
 for num in range(2, 101):          
-    prime1 = True               
+    primez = True               
 
     for i in range(2, num):        
         if num % i == 0:        
-            prime1 = False
+            primez = False
             break                  
 
     if prime1:
