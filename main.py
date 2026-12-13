@@ -15,13 +15,16 @@ def main():
             continue
         n = int(input("Enter an integer: "))
         if choice == "1":
-            result = mymath.factorial(n)
+            result = mymath.facto(n)
             if result is None:
                 print("Factorial is not defined for negative numbers.")
             else:
                 print("Factorial of", n, "is", result)
         elif choice == "2":
-            if mymath.is_prime(n):
+            if mymath.primez(n):
                 print(n, "is a prime number")
             else:
-                print(n, "is not a prime number")
+                 print(n, "is not a prime number")
+        elif choice == "3":
+                print("Reverse of", n, "is", mymath.reverse(n))
+main()
